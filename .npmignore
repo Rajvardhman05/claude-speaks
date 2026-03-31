@@ -1,0 +1,6 @@
+src/
+app/
+tsconfig.json
+.claude*
+*.log
+node_modules/
